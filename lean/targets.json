@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000619-C490-RealSetsHaveLogarithmicDissociatedSubsets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "59c083398181f5eeaca8aa82cec57c5149575d04d9f5808fb7a111a91736428d",
+      "source": {
+        "revision": "a14760dc437c313d4f8668790b255bedeb468b85",
+        "path": "README.md",
+        "sha256": "06a7bc479fce090c19b4c0baeca78fb8e31aff883061007c23dcf2826430cd31",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Paul Erdős, Extremal problems in number theory (1965), printed p. 188 (PDF p. 8), paragraph beginning “It is not difficult to show that” and the sentence beginning “Perhaps this can be improved.”",
+        "prior_credit": "Erdős records the weaker bound with logarithm base three and gives consecutive integers as a nearly extremal example. The Formal Conjectures authors separately formalize the base-two question and prove the base-three bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does every set $A$ of $n$ real numbers, where $n$ is a positive integer, contain a subset $B\\subseteq A$ with $|B|\\geq \\lfloor\\log_2 n\\rfloor$ such that\n$$\n\\sum_{b\\in S} b\\ne \\sum_{b\\in T} b\n\\qquad\\text{for all distinct } S,T\\subseteq B?\n$$\nThe empty subset is included and has sum zero.",
+          "title": "Base-two logarithmic lower bound for dissociated subsets of real sets (Erdős Problem 963)",
+          "value": "This fixes the universal size guarantee for real sets, with the base, rounding and distinctness condition required for a proof or counterexample."
+        },
+        "zh": {
+          "statement": "设 $n$ 为正整数。任给由 $n$ 个实数组成的集合 $A$，是否总存在子集 $B\\subseteq A$，使得 $|B|\\geq \\lfloor\\log_2 n\\rfloor$，且\n$$\n\\sum_{b\\in S} b\\ne \\sum_{b\\in T} b\n\\qquad\\text{对任意两个不同的子集 } S,T\\subseteq B \\text{ 成立？}\n$$\n空集也计入，其元素之和为零。",
+          "title": "实数集的解离子集能否达到以二为底的对数下界（埃尔德什问题 963）",
+          "value": "这一形式化明确了任意实数集的子集大小保证，包括对数底数、向下取整和子集和互异的条件，便于验证证明或反例。"
+        }
+      }
+    }
+  }
 }
