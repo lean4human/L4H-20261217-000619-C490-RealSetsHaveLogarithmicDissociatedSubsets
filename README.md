@@ -1,3 +1,24 @@
+# Base-two logarithmic lower bound for dissociated subsets of real sets (Erdős Problem 963)
+
+## Original statement
+
+Does every set $A$ of $n$ real numbers, where $n$ is a positive integer, contain a subset $B\subseteq A$ with $|B|\geq \lfloor\log_2 n\rfloor$ such that
+$$
+\sum_{b\in S} b\ne \sum_{b\in T} b
+\qquad\text{for all distinct } S,T\subseteq B?
+$$
+The empty subset is included and has sum zero.
+
+## Source or original work
+
+Paul Erdős, Extremal problems in number theory (1965), printed page 188. See also Erdős Problems 963 and its citation of Va99, item 1.22.
+
+## Definitions and assumptions
+
+The integer $n$ is positive and $A\subseteq\mathbb{R}$ has exactly $n$ elements. The set may include zero and negative numbers.
+
+[Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
+
 # Lean4Human Proof Workspace
 
 **English** · [简体中文](#简体中文)
